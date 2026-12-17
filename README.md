@@ -208,7 +208,7 @@ University-Department-System/
 
 ## Testing and Troubleshooting
 
-**Testing:** Verified every menu option with valid and invalid inputs (bad e-mails, duplicate IDs, full courses, out-of-range scores, and unknown IDs), confirmed CSV persistence across restarts, and tested corrupted CSV row recovery.
+**Testing:** Verified every menu option with valid and invalid inputs (bad e-mails, duplicate IDs, full courses, out-of-range scores, and unknown IDs), confirmed CSV persistence when restarts and tested corrupted CSV row recovery.
 
 **Troubleshooting:**
 - **`python` not found:** Use `python3 main.py` (macOS/Linux) or `py main.py` (Windows).
@@ -220,7 +220,7 @@ University-Department-System/
 ## Future Improvements
 
 - Migrate storage from CSV files to an **SQLite** database.
-- Add a **GUI** (Tkinter) or web interface.
+- Add a **GUI** or web interface.
 - Add a `Lecturer` class with course-load limits and credit-weighted GPA calculations.
 - Add automated unit tests using `unittest` and PDF transcript export.
 
